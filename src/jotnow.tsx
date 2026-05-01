@@ -1,4 +1,11 @@
-import { Form, ActionPanel, Action, popToRoot, Clipboard, showHUD } from "@raycast/api";
+import {
+  Form,
+  ActionPanel,
+  Action,
+  popToRoot,
+  Clipboard,
+  showHUD,
+} from "@raycast/api";
 import { useState } from "react";
 
 export default function JotNow() {
